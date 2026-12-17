@@ -1,0 +1,11 @@
+*.o
+*.exe
+*.out
+*.obj
+leftist_heap
+.vscode/
+.idea/
+*.tmp
+*.log
+.DS_Store
+thumbs.dt
